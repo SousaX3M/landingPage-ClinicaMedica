@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Vida Plena</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+
+  <!-- Ícones -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #333;
+      padding-top: 70px; /* Compensa a navbar fixa */
+    }
+
+    h1, h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #007b9e;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      background-color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: #007b9e !important;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #007b9e !important;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                  url('images/hero.jpg') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn-cta {
+      background-color: #7DCFB6;
+      border: none;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-cta:hover {
+      background-color: #007b9e;
+    }
+
+    /* ===== Cards ===== */
+    .card i {
+      font-size: 2rem;
+      color: #007b9e;
+      margin-bottom: 1rem;
+    }
+
+    /* ===== Depoimentos ===== */
+    blockquote {
+      border-left: 4px solid #007b9e;
+      padding-left: 1rem;
+      font-style: italic;
+      background-color: #f8f9fa;
+    }
+
+    /* ===== Rodapé ===== */
+    .footer {
+      background-color: #f5f5f5;
+      padding: 2rem 0;
+    }
+
+    .footer a {
+      color: #007b9e;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">Clínica Vida Plena</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipe">Equipe</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <header class="hero" id="hero">
+    <div class="container">
+      <h1>Sua saúde em boas mãos</h1>
+      <p class="lead mb-4">Atendimento humanizado para toda a família, com cuidado e confiança.</p>
+      <a href="#contato" class="btn btn-cta">Agende sua Consulta</a>
+    </div>
+  </header>
+
+  <!-- ===== Serviços ===== -->
+  <section class="py-5 text-center bg-light" id="servicos">
+    <div class="container">
+      <h2 class="mb-4">Nossos Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card p-4 h-100">
+            <i class="fas fa-user-md"></i>
+            <h5 class="mt-3">Clínica Geral</h5>
+            <p>Acompanhamento médico completo e personalizado.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-4 h-100">
+            <i class="fas fa-baby"></i>
+            <h5 class="mt-3">Pediatria</h5>
+            <p>Cuidado especializado para a saúde e bem-estar das crianças.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-4 h-100">
+            <i class="fas fa-heartbeat"></i>
+            <h5 class="mt-3">Geriatria</h5>
+            <p>Atendimento dedicado aos cuidados da terceira idade.</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card p-4 h-100">
+            <i class="fas fa-vials"></i>
+            <h5 class="mt-3">Exames de Rotina</h5>
+            <p>Realize seus exames com conforto e agilidade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Nossa Equipe ===== -->
+  <section class="py-5 text-center" id="equipe">
+    <div class="container">
+      <h2 class="mb-4">Nossa Equipe</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm p-3">
+            <img src="images/equipe1.jpg" class="rounded-circle mx-auto" width="150" height="150" alt="Dr. João Silva">
+            <h5 class="mt-3">Dr. João Silva</h5>
+            <p class="mb-1">Clínico Geral - CRM 12345-SP</p>
+            <small>Mais de 10 anos de experiência em medicina preventiva.</small>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm p-3">
+            <img src="images/equipe2.jpg" class="rounded-circle mx-auto" width="150" height="150" alt="Dra. Maria Souza">
+            <h5 class="mt-3">Dra. Maria Souza</h5>
+            <p class="mb-1">Pediatra - CRM 67890-SP</p>
+            <small>Atendimento acolhedor e dedicado ao público infantil.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Depoimentos ===== -->
+  <section class="py-5 bg-light text-center" id="depoimentos">
+    <div class="container">
+      <h2 class="mb-4">O que dizem nossos pacientes</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4">
+          <blockquote>“Excelente atendimento! Me senti acolhida desde o primeiro contato.”<br><cite>- Ana P.</cite></blockquote>
+        </div>
+        <div class="col-md-4">
+          <blockquote>“Clínica limpa, organizada e médicos muito atenciosos. Recomendo!”<br><cite>- Carlos M.</cite></blockquote>
+        </div>
+        <div class="col-md-4">
+          <blockquote>“Fiz meu check-up anual e adorei o atendimento humanizado.”<br><cite>- Júlia R.</cite></blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contato ===== -->
+  <section class="py-5 text-center" id="contato">
+    <div class="container">
+      <h2 class="mb-4">Agende sua Consulta</h2>
+      <form class="mx-auto" style="max-width: 500px;" id="form-contato">
+        <div class="mb-3">
+          <label class="form-label">Nome*</label>
+          <input type="text" id="nome" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Telefone / WhatsApp*</label>
+          <input type="tel" id="telefone" class="form-control" required placeholder="(00) 00000-0000">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">E-mail*</label>
+          <input type="email" id="email" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Motivo da Consulta</label>
+          <textarea id="mensagem" class="form-control" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-cta w-100">Enviar Mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="footer text-center">
+    <div class="container">
+      <p><strong>Clínica Vida Plena</strong></p>
+      <p>Rua das Flores, 123 - Centro - São Paulo/SP</p>
+      <p><a href="tel:+5511999999999">(11) 99999-9999</a> | 
+         <a href="https://wa.me/5511999999999" target="_blank">WhatsApp</a></p>
+      <p>Horário: Seg a Sex, 8h às 18h</p>
+
+      <div class="mt-3">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18..." width="100%" height="200" style="border:0;" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
